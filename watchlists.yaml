@@ -14,8 +14,6 @@ politicians:
   - Tommy Tuberville
   - Debbie Wasserman Schultz
   - Kevin Hern
-  - Rob Bresnahan
-  - Cleo Fields
   - Maria Elvira Salazar  # R-FL; 14-trade near-full-portfolio liquidation filed 2026-10-07
   - Gilbert Cisneros    # D-CA31; 57 trades filed 2026-10-05/12, most active House trader in window
   - Lisa McClain       # R-MI09; 9 trades filed 2026-10-12, among most active House filers in window (added 2026-10-26)
@@ -32,6 +30,11 @@ politicians:
   - Byron Donalds      # R-FL19; 8 trades filed 2026-11-16, incl. IBKR buy and full sales of ADSK/NFLX/ZTS (added 2026-11-23)
   - Scott H. Peters    # D-CA50; 6 trades filed 2026-11-13 incl. $500K-$1M T-bill sale; 30 trades/~$8.4M in 90 days (added 2026-11-23)
   - Ted Cruz           # R-TX Senate; $250K-$500K partial sale of GS filed 2026-11-20 (added 2026-11-23)
+  - Harriet Hageman    # R-WY00; 169 trades filed 2026-11-23, most active member of Congress in Nov 2026 (added 2026-11-30)
+  - Robert F. Onder    # R-MO03; 12 full sales filed 2026-11-24, near-full liquidation (added 2026-11-30)
+  - John Boozman       # R-AR Senate; 21 trades in last 45 days, 8 filed 2026-11-17 (added 2026-11-30)
+  - Rand Paul          # R-KY Senate; 3 NVDA buys filed 2026-11-25 (added 2026-11-30)
+  - Michael Rulli      # R-OH06; 6 trades filed 2026-11-18 incl. NVDA/GOOGL sales, MSFT buy (added 2026-11-30)
 
 investors:
   # Individuals tracked via 13F filings (their funds) + Form 4 where applicable
@@ -77,6 +80,9 @@ public_figures:
   - Brown Gregory Q    # Motorola Solutions chairman/CEO — ~$70M MSI sells Nov 6-16, no 10b5-1 plan; 9 MSI insiders sold ~$111M in 3 days (added 2026-11-23)
   - Icahn Carl C       # activist investor — ~$39M CTRI sells in 4 trades filed 2026-11-12/17 (added 2026-11-23)
   - Sankar Shyam       # Palantir CTO — ~$41M PLTR sells in 3 trades filed 2026-11-13 (added 2026-11-23)
+  - Thiel Peter        # Palantir co-founder/director — ~$122.3M PLTR open-market buy filed 2026-11-24, largest insider buy of the week (added 2026-11-30)
+  - Karp Alexander C.  # Palantir CEO — ~$75M PLTR sells filed 2026-11-24, mostly RSU tax withholding (added 2026-11-30)
+  - Booth Bruce        # Atlas Venture partner — ~$121M KYMR sells in 9 trades filed 2026-11-27 (added 2026-11-30)
 
 firms:
   # Major investment firms tracked via 13F
