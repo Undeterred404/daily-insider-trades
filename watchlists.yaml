@@ -16,15 +16,12 @@ politicians:
   - Kevin Hern
   - Maria Elvira Salazar  # R-FL; 14-trade near-full-portfolio liquidation filed 2026-10-07
   - Gilbert Cisneros    # D-CA31; 57 trades filed 2026-10-05/12, most active House trader in window
-  - Lisa McClain       # R-MI09; 9 trades filed 2026-10-12, among most active House filers in window (added 2026-10-26)
   - Jonathan Jackson   # D-IL01; 6 trades filed 2026-10-19, incl. $50-100K DDOG/EL buys (added 2026-10-26)
   - David J. Taylor    # R-OH02; 9 trades filed 2026-10-01/15 (added 2026-10-26)
   - Suzan DelBene      # D-WA01; 9 trades filed 2026-09-30/10-14, incl. $250-500K blocks (added 2026-10-26)
-  - Pete Sessions      # R-TX17; 17 trades filed 2026-10-27, near-full-portfolio liquidation incl. $250-500K full sales of MSFT/COST/AAPL (added 2026-11-02)
   - Richard Blumenthal # D-CT Senate; 32 trades filed 2026-10-26 incl. $500K-$1M full sale of Captivate Network LP (added 2026-11-09)
   - David McCormick    # R-PA Senate; 19 trades filed 2026-10-29, multiple $500K-$1M muni-bond legs (added 2026-11-09)
   - Alan Armstrong     # R-OK Senate; 706 trades in 2026, 2nd-most-active in Congress, incl. $5M-$25M WMB sale (added 2026-11-09)
-  - April McClain Delaney # D-MD06; 322 trades in 2026, 3rd-most-active in Congress (added 2026-11-09)
   - Thomas H. Kean Jr.  # R-NJ07; 12 trades filed 2026-10-30, 66 trades in last 12 months (added 2026-11-16)
   - John J. McGuire     # R-VA05; 10 trades across filings 2026-11-01/06, incl. MU buys and WDC full sale (added 2026-11-16)
   - Byron Donalds      # R-FL19; 8 trades filed 2026-11-16, incl. IBKR buy and full sales of ADSK/NFLX/ZTS (added 2026-11-23)
@@ -35,6 +32,10 @@ politicians:
   - John Boozman       # R-AR Senate; 21 trades in last 45 days, 8 filed 2026-11-17 (added 2026-11-30)
   - Rand Paul          # R-KY Senate; 3 NVDA buys filed 2026-11-25 (added 2026-11-30)
   - Michael Rulli      # R-OH06; 6 trades filed 2026-11-18 incl. NVDA/GOOGL sales, MSFT buy (added 2026-11-30)
+  - William R. Keating # D-MA09; 67 trades filed in last 45 days, 42 in Dec 2026 — most active member in Dec (added 2026-12-07)
+  - Diana Harshbarger  # R-TN01; 19 trades filed in last 45 days, 10th most active filer (added 2026-12-07)
+  - Sheri Biggs        # R-SC03; 6 trades filed 2026-12-03 incl. $500K-$1M JPM Finance full sale and >$1M spouse buys (added 2026-12-07)
+  - John W. Hickenlooper # D-CO Senate; last filing 2026-11-29, 127 trades on record, ~$17M disclosed volume (added 2026-12-07)
 
 investors:
   # Individuals tracked via 13F filings (their funds) + Form 4 where applicable
@@ -65,10 +66,7 @@ public_figures:
   # NOTE: matching is a plain substring against the SEC owner_name, which is
   # stored last-first (e.g. "Tenev Vladimir"), so new entries use that order.
   # Pre-existing entries (First Last) don't match any observed owner_name.
-  - Tenev Vladimir    # Robinhood CEO — ~$73M HOOD sells filed 2026-10-07
   - Ullal Jayshree    # Arista CEO — ~$113M ANET sells filed 2026-10-09
-  - Sahin Ugur        # BioNTech CEO — ~$30M BNTX sells across 2026-10-06/09
-  - Durban Egon       # Dell director / Silver Lake co-CEO — ~$145M DELL sells filed 2026-10-06/09 (distribution burst; 1 filing prior)
   - Cohen Ryan        # GameStop CEO — ~$33M GME open-market buys filed 2026-09-29/10-13 (added 2026-10-26)
   - Slootman Frank    # Snowflake director — ~$94.9M SNOW sells filed 2026-10-21 (300k shares, 10b5-1, ~94% cut in direct holding) (added 2026-11-02)
   - Squeri Stephen J  # Amex chairman/CEO — ~$99M AXP sells filed 2026-11-06 (added 2026-11-09)
