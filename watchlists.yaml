@@ -10,9 +10,7 @@ politicians:
   - Josh Gottheimer
   - Michael McCaul
   - Ro Khanna
-  - Dan Crenshaw
   - Tommy Tuberville
-  - Debbie Wasserman Schultz
   - Kevin Hern
   - Maria Elvira Salazar  # R-FL; 14-trade near-full-portfolio liquidation filed 2026-10-07
   - Gilbert Cisneros    # D-CA31; 57 trades filed 2026-10-05/12, most active House trader in window
@@ -36,6 +34,7 @@ politicians:
   - Diana Harshbarger  # R-TN01; 19 trades filed in last 45 days, 10th most active filer (added 2026-12-07)
   - Sheri Biggs        # R-SC03; 6 trades filed 2026-12-03 incl. $500K-$1M JPM Finance full sale and >$1M spouse buys (added 2026-12-07)
   - John W. Hickenlooper # D-CO Senate; last filing 2026-11-29, 127 trades on record, ~$17M disclosed volume (added 2026-12-07)
+  - Rick Scott         # R-FL Senate; 7 muni-bond trades filed 2026-12-09 in $100K-$1M bands, 422 trades on record (added 2026-12-14)
 
 investors:
   # Individuals tracked via 13F filings (their funds) + Form 4 where applicable
@@ -81,6 +80,7 @@ public_figures:
   - Thiel Peter        # Palantir co-founder/director — ~$122.3M PLTR open-market buy filed 2026-11-24, largest insider buy of the week (added 2026-11-30)
   - Karp Alexander C.  # Palantir CEO — ~$75M PLTR sells filed 2026-11-24, mostly RSU tax withholding (added 2026-11-30)
   - Booth Bruce        # Atlas Venture partner — ~$121M KYMR sells in 9 trades filed 2026-11-27 (added 2026-11-30)
+  - Hoge Stephen       # Moderna president — ~$220M MRNA sells filed 2026-12-04 (10b5-1 option exercise-and-sell; repeat monthly plan sales Sep-Dec) (added 2026-12-14)
 
 firms:
   # Major investment firms tracked via 13F
