@@ -54,23 +54,21 @@ investors:
 public_figures:
   # High-profile individuals flagged in Form 4 insider data (substring match
   # against the reporting owner's name, case-insensitive)
-  - Elon Musk
-  - Jensen Huang
-  - Tim Cook
-  - Satya Nadella
-  - Jeff Bezos
-  - Mark Zuckerberg
-  - Jamie Dimon
-  - Sundar Pichai
   # NOTE: matching is a plain substring against the SEC owner_name, which is
-  # stored last-first (e.g. "Tenev Vladimir"), so new entries use that order.
-  # Pre-existing entries (First Last) don't match any observed owner_name.
+  # stored last-first (e.g. "Tenev Vladimir"), so entries use that order.
+  # (The original First-Last entries never matched; flipped 2026-12-21.)
+  - Musk Elon
+  - Huang Jensen
+  - Cook Timothy
+  - Nadella Satya
+  - Bezos Jeffrey
+  - Zuckerberg Mark
+  - Dimon James
+  - Pichai Sundar
   - Ullal Jayshree    # Arista CEO — ~$113M ANET sells filed 2026-10-09
-  - Cohen Ryan        # GameStop CEO — ~$33M GME open-market buys filed 2026-09-29/10-13 (added 2026-10-26)
   - Slootman Frank    # Snowflake director — ~$94.9M SNOW sells filed 2026-10-21 (300k shares, 10b5-1, ~94% cut in direct holding) (added 2026-11-02)
   - Squeri Stephen J  # Amex chairman/CEO — ~$99M AXP sells filed 2026-11-06 (added 2026-11-09)
   - Meister Keith A.  # Corvex founder — $44.7M MGM open-market buy + ~$48M ILMN sells filed 2026-11-03/05 (added 2026-11-09)
-  - Boersma Travis    # Dutch Bros exec chairman — ~$127M BROS sells in 14 trades filed 2026-10-30/11-04 (added 2026-11-09)
   - Wilhelmsen Arne Alexander # Royal Caribbean director — ~$100M+ RCL sells in 15 trades filed 2026-11-06/13 (added 2026-11-16)
   - Stryker Ronda E   # Stryker Corp director/heir — ~$175M SYK sells in 5 trades filed 2026-11-09 (added 2026-11-16)
   - Bechtolsheim Andreas # Arista co-founder — ~$41M+ ANET sells in 5 trades filed 2026-11-09/10 (added 2026-11-16)
@@ -81,6 +79,9 @@ public_figures:
   - Karp Alexander C.  # Palantir CEO — ~$75M PLTR sells filed 2026-11-24, mostly RSU tax withholding (added 2026-11-30)
   - Booth Bruce        # Atlas Venture partner — ~$121M KYMR sells in 9 trades filed 2026-11-27 (added 2026-11-30)
   - Hoge Stephen       # Moderna president — ~$220M MRNA sells filed 2026-12-04 (10b5-1 option exercise-and-sell; repeat monthly plan sales Sep-Dec) (added 2026-12-14)
+  - SAMUELI HENRY      # Broadcom co-founder/director — ~$250M AVGO sells filed 2026-12-16, 4th quarterly ~$250M 10b5-1 sale of 2026 (~$1B total) (added 2026-12-21)
+  - SCHWARTZ NORMAN D  # Bio-Rad chairman/CEO — ~$319M BIO sells filed 2026-12-16 (added 2026-12-21)
+  - MNUCHIN STEVEN T   # former Treasury Secretary — ~$50M FLG open-market buys filed 2026-12-15 (added 2026-12-21)
 
 firms:
   # Major investment firms tracked via 13F
